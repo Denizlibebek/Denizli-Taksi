@@ -1,5 +1,5 @@
 {
-  "name": "Elazığ VIP Ulaşım",
+  "name": "Denizli VIP Ulaşım",
   "short_name": "VIP Ulaşım",
   "start_url": "./",
   "display": "standalone",
@@ -7,7 +7,7 @@
   "theme_color": "#ffca08",
   "icons": [
     {
-      "src": "Elazığ Taksi.jpg",
+      "src": "Denizli Taksi.jpg",
       "sizes": "192x192 512x512 1024x1024",
       "type": "image/jpeg",
       "purpose": "any maskable"
